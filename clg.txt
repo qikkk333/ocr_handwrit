@@ -1,0 +1,10 @@
+scikit-learn
+matplotlib
+numpy
+scipy
+pandas 
+numpy<2
+pandas
+scikit-learn
+matplotlib
+tensorflow==2.15.0
